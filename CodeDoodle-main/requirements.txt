@@ -1,4 +1,4 @@
 streamlit>=1.40
-google-genai>=1.0
+groq
 pillow>=10.0
 python-dotenv>=1.0
